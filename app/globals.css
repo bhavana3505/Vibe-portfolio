@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-primary text-accent font-body antialiased;
+}
+
+::selection {
+  background-color: #0ea5e9;
+  color: #f9fafb;
+}
+
